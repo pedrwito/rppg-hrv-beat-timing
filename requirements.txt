@@ -1,0 +1,13 @@
+numpy==2.4.4
+pandas==2.3.3
+scipy==1.16.2
+matplotlib==3.10.6
+scikit-learn==1.7.2
+opencv-python==4.11.0.86
+mediapipe==0.10.21
+neurokit2==0.2.13
+vitaldb==1.7.2
+wfdb==4.3.1
+pytest==9.1.1
+# only for the deep learning models (e5_dl.py)
+# torch==2.12.0

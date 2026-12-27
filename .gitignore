@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+data/
+external_tools/
+UBFC_DATASET_MERGED/
+UBFC results PhysFormer and POS all subjects/
+studies/*/results/*
+!studies/followup_hrv/results/e0b_real/
+studies/followup_hrv/results/e0b_real/*
+!studies/followup_hrv/results/e0b_real/noise_levels.json
